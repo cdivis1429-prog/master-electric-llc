@@ -15,4 +15,4 @@ npm run deploy     # publishes site/ to the gh-pages branch
 Changes show up on masterelectricdenver.com within a few minutes.
 
 ## Contact form
-The quote form posts to Web3Forms (web3forms.com, free plan, 250 submissions/month), which emails submissions to masterelectricllc@outlook.com. The access key is `WEB3FORMS_KEY` in `tools/build_site.py`; it is public by design. After sending, visitors are redirected to thank-you.html.
+The quote form posts to Web3Forms (web3forms.com, free plan, 250 submissions/month), which emails submissions to the address the access key was created with (masterelectricllc@outlook.com, forwarded to corey@masterelectricdenver.com). The site shows office@masterelectricdenver.com. The access key is `WEB3FORMS_KEY` in `tools/build_site.py`; it is public by design. After sending, visitors are redirected to thank-you.html.
